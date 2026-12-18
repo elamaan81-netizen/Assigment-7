@@ -1,4 +1,3 @@
-# 15. Данные студентов по ID
 n = int(input())
 students = {}
 
