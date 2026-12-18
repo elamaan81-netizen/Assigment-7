@@ -1,4 +1,3 @@
-# 05. Проверка на анаграммы
 def count_chars(word):
     counts = {}
     for char in word:
