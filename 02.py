@@ -1,4 +1,3 @@
-# 02. Подсчёт слов
 words = input().split()
 counts = {}
 
