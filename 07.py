@@ -1,4 +1,3 @@
-# 07. Объединение двух словарей
 from ast import literal_eval
 
 left, right = input().split("}", 1)
