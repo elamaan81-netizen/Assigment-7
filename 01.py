@@ -1,0 +1,8 @@
+# 01. Подсчёт символов
+text = input()
+counts = {}
+
+for char in text:
+    counts[char] = counts.get(char, 0) + 1
+
+print(counts)
