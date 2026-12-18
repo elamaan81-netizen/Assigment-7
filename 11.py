@@ -1,4 +1,3 @@
-# 11. Подсчёт гласных и согласных
 text = input().lower()
 counts = {"vowels": 0, "consonants": 0}
 
